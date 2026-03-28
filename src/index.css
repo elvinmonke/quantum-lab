@@ -1,0 +1,38 @@
+:root {
+  --bg: #06060e;
+  --surface: #0e0e1e;
+  --surface-2: #161630;
+  --border: #252550;
+  --primary: #7c6ff7;
+  --primary-dim: #5a50b0;
+  --accent: #00e5ff;
+  --accent-dim: rgba(0, 229, 255, 0.15);
+  --text: #c8c8e0;
+  --text-bright: #eeeef8;
+  --text-dim: #666688;
+  --up: #7c6ff7;
+  --down: #ff4488;
+  --entangled: #00e5ff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
